@@ -1,5 +1,14 @@
 ## Hi there 👋
+tms-runner release key
 
+Releases of tms-runner are signed with this minisign key:
+
+```
+untrusted comment: minisign public key 81BC94A80FCFD1BD
+RWS90c8PqJS8gWQtii4Zed7WLwEMRf/mQq3xiDOQ8msuMTzD85HAUBon
+```
+
+Verify: `minisign -V -P RWS90c8PqJS8gWQtii4Zed7WLwEMRf/mQq3xiDOQ8msuMTzD85HAUBon -m <file>`
 <!--
 **nangirril/nangirril** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
