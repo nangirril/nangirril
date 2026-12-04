@@ -1,5 +1,5 @@
 ## Hi there 👋
-tms-runner release key
+### tms-runner release key
 
 Releases of tms-runner are signed with this minisign key:
 
